@@ -1,0 +1,452 @@
+<!--
+    Nama    : DWI YOGA ZULFAN ANGGARA
+    NIM     : 25.12.3661
+    Kelas   : SI-05
+    Tanggal : 22 Mei 2026
+    Mata Kuliah : Pengenalan Perancangan Web (SI071)
+    Universitas : Universitas Amikom Yogyakarta
+-->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerja Sama - Dwi Yoga Zulfan Anggara</title>
+    <link rel="stylesheet" href="style5.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<style>
+    :root {
+    --primary: #6a11cb;
+    --secondary: #2575fc;
+    --accent: #ff9800;
+    --light-bg: #f4f7ff;
+    --text: #333;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    color: var(--text);
+}
+.navbar {
+    background: linear-gradient(90deg, var(--primary), var(--secondary)) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+.nav-link {
+    color: rgba(255,255,255,0.9) !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: #ffe082 !important;
+}
+.page-header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px 45px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+.page-header h1 {
+    font-size: 2.4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.page-header p {
+    color: #e0e0e0;
+    margin: 0;
+}
+.form-wrapper {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+.form-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 38px 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.form-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+.form-section-title {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: var(--primary);
+    border-left: 5px solid var(--accent);
+    padding-left: 12px;
+    margin: 28px 0 16px;
+}
+.form-section-title:first-of-type {
+    margin-top: 0;
+}
+.form-label {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #444;
+}
+.form-control,
+.form-select {
+    border: 1.5px solid #dcdcdc;
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-size: 0.93rem;
+    transition: 0.3s;
+    background: #fff;
+}
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 4px rgba(37,117,252,0.15);
+    outline: none;
+}
+.form-check-input:checked {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+}
+.btn-submit {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 36px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: 0.3s;
+    box-shadow: 0 5px 14px rgba(37,117,252,0.25);
+}
+.btn-submit:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+    color: #fff;
+}
+.btn-reset {
+    background: #fff;
+    color: var(--primary);
+    border: 2px solid #d0d7ff;
+    border-radius: 30px;
+    padding: 11px 36px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.btn-reset:hover {
+    border-color: var(--primary);
+    background: #f4f7ff;
+}
+.req {
+    color: #ff4d6d;
+}
+.form-divider {
+    border: none;
+    border-top: 1.5px dashed #dfe6ff;
+    margin: 24px 0;
+}
+footer {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: #e0e0e0;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    margin-top: 30px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+footer span {
+    color: #ffe082;
+    font-weight: bold;
+}
+@media (max-width: 576px) {
+    .form-card {
+        padding: 24px 18px;
+    }
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    .btn-submit,
+    .btn-reset {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+</style>
+<body>
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index1.html">
+            <i class="bi bi-person-circle me-2"></i>MyPortfolio
+        </a>
+        <button class="navbar-toggler border-0" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index1.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kerjasama2.html">Kerja Sama</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contacus.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<header class="page-header">
+    <div class="container">
+        <h1><i class="bi bi-handshake me-2" style="color:var(--accent);"></i>Kerja Sama</h1>
+        <p class="mb-0">Tertarik berkolaborasi? Isi formulir di bawah ini.</p>
+    </div>
+</header>
+<div class="form-wrapper">
+    <div class="form-card">
+        <h4 style="font-family:'Playfair Display',serif; text-align:center; margin-bottom:6px;">
+            Formulir Penawaran Kerjasama
+        </h4>
+        <p style="text-align:center; color:#aaa; font-size:0.87rem; margin-bottom:24px;">
+            Kolom bertanda <span class="req">*</span> wajib diisi
+        </p>
+        <form id="formKerjasama" novalidate>
+            <div class="form-section-title"><i class="bi bi-person me-2"></i>Data Diri</div>
+            
+            <div class="mb-3">
+                <label for="nama" class="form-label">Nama Lengkap <span class="req">*</span></label>
+                <input type="text" class="form-control" id="nama" name="nama"
+                       placeholder="Masukkan nama lengkap Anda" required>
+            </div>
+            
+            <div class="mb-3">
+                <label for="alamat" class="form-label">Alamat / Instansi <span class="req">*</span></label>
+                <input type="text" class="form-control" id="alamat" name="alamat"
+                       placeholder="Nama instansi atau perusahaan" required>
+            </div>
+            
+            <div class="mb-3">
+                <label for="noWa" class="form-label">No. WhatsApp <span class="req">*</span></label>
+                <input type="text" class="form-control" id="noWa" name="noWa"
+                       placeholder="Contoh: 08123456789" required>
+            </div>
+            
+            <div class="mb-3">
+                <label for="email" class="form-label">Alamat Email <span class="req">*</span></label>
+                <input type="email" class="form-control" id="email" name="email"
+                       placeholder="contoh@email.com" required>
+            </div>
+            <hr class="form-divider">
+            <div class="form-section-title"><i class="bi bi-briefcase me-2"></i>Detail Penawaran</div>
+            
+            <div class="mb-3">
+                <label class="form-label d-block">Jenis Kelamin <span class="req">*</span></label>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="jenisKelamin"
+                           id="radioLaki" value="Laki-Laki" required>
+                    <label class="form-check-label" for="radioLaki">Laki-Laki</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="jenisKelamin"
+                           id="radioPerempuan" value="Perempuan">
+                    <label class="form-check-label" for="radioPerempuan">Perempuan</label>
+                </div>
+            </div>
+            
+            <div class="mb-3">
+                <label class="form-label d-block">Bidang Kerjasama <span class="req">*</span></label>
+                <div class="row">
+                    <div class="col-6 col-md-4">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cbMultimedia" name="bidang" value="Multimedia">
+                            <label class="form-check-label" for="cbMultimedia">Multimedia</label>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cbWebDev" name="bidang" value="Web Dev">
+                            <label class="form-check-label" for="cbWebDev">Web Dev</label>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cbFintech" name="bidang" value="Fintech">
+                            <label class="form-check-label" for="cbFintech">Fintech</label>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cbDesain" name="bidang" value="Desain">
+                            <label class="form-check-label" for="cbDesain">Desain UI/UX</label>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cbData" name="bidang" value="Data Science">
+                            <label class="form-check-label" for="cbData">Data Science</label>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cbLain" name="bidang" value="Lainnya">
+                            <label class="form-check-label" for="cbLain">Lainnya</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-3">
+                <label for="filePenawaran" class="form-label">File Penawaran <span class="req">*</span></label>
+                <input type="file" class="form-control" id="filePenawaran" name="filePenawaran"
+                       accept=".pdf,.doc,.docx,.ppt,.pptx" required>
+                <div class="form-text">Format: PDF, DOC, DOCX, PPT. Maks 5 MB.</div>
+            </div>
+            
+            <div class="mb-3">
+                <label for="tanggal" class="form-label">Tanggal Pelaksanaan <span class="req">*</span></label>
+                <input type="datetime-local" class="form-control" id="tanggal" name="tanggal" required>
+            </div>
+            
+            <div class="mb-3">
+                <label for="domisili" class="form-label">Domisili <span class="req">*</span></label>
+                <select class="form-select" id="domisili" name="domisili" required>
+                    <option value="" disabled selected>-- Pilih Domisili --</option>
+                    <option>Yogyakarta</option>
+                    <option>Jakarta</option>
+                    <option>Bandung</option>
+                    <option>Semarang</option>
+                    <option>Surabaya</option>
+                    <option>Magelang</option>
+                    <option>Solo</option>
+                    <option>Bali</option>
+                    <option>Lainnya</option>
+                </select>
+            </div>
+            
+            <div class="mb-4">
+                <label for="pesan" class="form-label">Deskripsi / Pesan <span class="req">*</span></label>
+                <textarea class="form-control" id="pesan" name="pesan" rows="4"
+                          placeholder="Ceritakan lebih lanjut tentang penawaran kerja sama Anda..."
+                          required></textarea>
+            </div>
+            <hr class="form-divider">
+            
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <button type="submit" class="btn btn-submit">
+                    <i class="bi bi-send-fill me-2"></i>Kirim Penawaran
+                </button>
+                <button type="reset" class="btn btn-reset">
+                    <i class="bi bi-arrow-counterclockwise me-2"></i>Reset
+                </button>
+            </div>
+        </form>
+    </div>
+    <div class="text-center mt-4 mb-2" style="font-size:0.88rem;">
+        <a href="index1.html" style="color:var(--accent); text-decoration:none; font-weight:500;">
+            <i class="bi bi-arrow-left me-1"></i>Kembali ke halaman utama
+        </a>
+    </div>
+</div>
+<footer>
+    <p class="mb-0">
+        &copy; 2026 <span>DWI YOGA ZULFAN ANGGARA</span> · Universitas Amikom Yogyakarta ·
+        UTS Pengenalan Perancangan Web (SI071)
+    </p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.getElementById('formKerjasama').addEventListener('submit', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        let valid = true;
+        // ===== Cek semua input text & email & textarea & select =====
+        const fields = ['nama', 'alamat', 'noWa', 'email', 'tanggal', 'domisili', 'pesan'];
+        fields.forEach(function(id) {
+            const el = document.getElementById(id);
+            if (!el.value.trim()) {
+                el.classList.add('is-invalid');
+                valid = false;
+            } else {
+                el.classList.remove('is-invalid');
+                el.classList.add('is-valid');
+            }
+        });
+        // ===== Cek Radio: Jenis Kelamin =====
+        const genderChecked = document.querySelector('input[name="jenisKelamin"]:checked');
+        const genderError = document.getElementById('genderError');
+        if (!genderChecked) {
+            genderError.style.display = 'block';
+            valid = false;
+        } else {
+            genderError.style.display = 'none';
+        }
+        // ===== Cek Checkbox: Bidang Kerjasama =====
+        const bidangChecked = document.querySelectorAll('input[name="bidang"]:checked');
+        const bidangError = document.getElementById('bidangError');
+        if (bidangChecked.length === 0) {
+            bidangError.style.display = 'block';
+            valid = false;
+        } else {
+            bidangError.style.display = 'none';
+        }
+        // ===== Cek Upload File =====
+        const fileInput = document.getElementById('filePenawaran');
+        if (!fileInput.files[0]) {
+            fileInput.classList.add('is-invalid');
+            valid = false;
+        } else {
+            fileInput.classList.remove('is-invalid');
+            fileInput.classList.add('is-valid');
+        }
+        // ===== Jika semua valid =====
+        if (valid) {
+            alert('✅ Terima kasih! Penawaran kerja sama Anda telah berhasil dikirim.');
+            this.reset();
+            // Hapus semua tanda is-valid setelah reset
+            document.querySelectorAll('.is-valid').forEach(el => el.classList.remove('is-valid'));
+            genderError.style.display = 'none';
+            bidangError.style.display = 'none';
+        }
+    });
+    // ===== Real-time: hilangkan error saat user mulai mengisi =====
+    document.querySelectorAll('.form-control, .form-select').forEach(function(el) {
+        el.addEventListener('input', function() {
+            if (this.value.trim()) {
+                this.classList.remove('is-invalid');
+                this.classList.add('is-valid');
+            }
+        });
+    });
+    document.querySelectorAll('input[name="jenisKelamin"]').forEach(function(el) {
+        el.addEventListener('change', function() {
+            document.getElementById('genderError').style.display = 'none';
+        });
+    });
+    document.querySelectorAll('input[name="bidang"]').forEach(function(el) {
+        el.addEventListener('change', function() {
+            if (document.querySelectorAll('input[name="bidang"]:checked').length > 0) {
+                document.getElementById('bidangError').style.display = 'none';
+            }
+        });
+    });
+    document.getElementById('filePenawaran').addEventListener('change', function() {
+        if (this.files[0]) {
+            this.classList.remove('is-invalid');
+            this.classList.add('is-valid');
+        }
+    });
+</script>
+</body>
+</html>

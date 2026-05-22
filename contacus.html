@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak WhatsApp Saya</title>
+    <link rel="stylesheet" href="style6.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins", Arial, sans-serif;
+}
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(45deg,#ff416c,#ff4b2b,#1fa2ff,#12d8fa);
+    background-size:300% 300%;
+    animation: gradientMove 8s ease infinite;
+}
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+.card{
+    width:360px;
+    padding:32px;
+    border-radius:28px;
+    text-align:center;
+    color:#fff;
+    background: rgba(255,255,255,0.14);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.25),
+        0 0 25px rgba(255,255,255,0.15);
+    transition: .4s ease;
+    position: relative;
+    overflow:hidden;
+}
+.card::before{
+    content:"";
+    position:absolute;
+    width:180px;
+    height:180px;
+    background:rgba(255,255,255,0.15);
+    border-radius:50%;
+    top:-60px;
+    right:-60px;
+    filter: blur(10px);
+}
+.card::after{
+    content:"";
+    position:absolute;
+    width:140px;
+    height:140px;
+    background:rgba(255,255,255,0.1);
+    border-radius:50%;
+    bottom:-40px;
+    left:-40px;
+    filter: blur(10px);
+}
+.card:hover{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow:
+        0 15px 40px rgba(0,0,0,0.3),
+        0 0 40px rgba(255,255,255,0.2);
+}
+.icon{
+    font-size:60px;
+    color:#25D366;
+    margin-bottom:15px;
+    text-shadow:0 0 18px #25D366;
+    animation:bounce 1.6s infinite;
+}
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+h1{
+    font-size:26px;
+    margin-bottom:10px;
+    font-weight:700;
+}
+p{
+    font-size:14px;
+    opacity:.9;
+    margin-bottom:18px;
+    line-height:1.6;
+}
+.phone{
+    background:rgba(0,0,0,0.25);
+    padding:12px;
+    border-radius:14px;
+    margin-bottom:22px;
+    font-weight:600;
+    letter-spacing:1px;
+    border:1px solid rgba(255,255,255,0.15);
+}
+.btn-wa{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:13px 24px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:700;
+    color:#fff;
+    background: linear-gradient(45deg,#25D366,#128C7E);
+    box-shadow: 0 0 18px rgba(37,211,102,0.6);
+    transition:.3s ease;
+}
+.btn-wa:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 30px rgba(37,211,102,0.9);
+}
+.footer{
+    margin-top:18px;
+    font-size:12px;
+    opacity:.8;
+}
+@media(max-width:480px){
+    .card{
+        width:90%;
+        padding:26px;
+    }
+    h1{
+        font-size:22px;
+    }
+}
+</style>
+<body>
+<div class="container">
+    <div class="card">
+        <div class="icon">
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+        <h1>Hubungi Saya</h1>
+        <p>
+            Butuh bantuan atau kerja sama?<br> 
+            Langsung chat aja lewat WhatsApp
+        </p>
+        <div class="phone">📞0821-7332-0079</div>
+        <a href="https://wa.me/6282173320079?text=Halo,%20saya%20ingin%20bertanya%20tentang%20website?"
+           target="_blank"
+           class="btn-wa">
+            <i class="fa-brands fa-whatsapp"></i>
+            Chat Sekarang
+        </a>
+        <div class="footer">
+            ⚡ Fast Response • Online Everyday
+        </div>
+    </div>
+</div>
+</body>
+</html>
